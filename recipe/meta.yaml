@@ -3,7 +3,7 @@
 
 package:
   name: r-statsexpressions
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bd071261fcd461f3015889ac613295c33b7d67d2f5cf26a7bba54cad1be5afc7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
